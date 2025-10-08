@@ -40,7 +40,7 @@ Below are the main content sections of the Wiki.
 
 ## 🧱 3. Business Model Canvas
 
-![Business Canvas](https://github.com/ThinhNguyen7204/Share_Images/blob/master/1.%20DACN_Images/Business_canvas.png)
+![Business Canvas](https://github.com/ThinhNguyen7204/Share_Images/blob/master/DACN_Images/Business_canvas.png)
 
 ---
 
@@ -50,12 +50,12 @@ Below are the main content sections of the Wiki.
 **Target:** Identify the core features needed for the first version (Minimum Viable Product – MVP).
 
 <p align="center">
-  <img src="https://github.com/ThinhNguyen7204/Share_Images/blob/master/1.%20DACN_Images/MVP%20Features.png" width="700"/>
+  <img src="https://github.com/ThinhNguyen7204/Share_Images/blob/master/DACN_Images/MVP_Features.png" width="700"/>
 </p>
 
 ### 🎯 Impact–Effort Matrix
 <p align="center">
-  <img src="https://github.com/ThinhNguyen7204/Share_Images/blob/master/1.%20DACN_Images/ImpactEffort%20Matrix.png" width="700"/>
+  <img src="https://github.com/ThinhNguyen7204/Share_Images/blob/master/DACN_Images/ImpactEffort%20Matrix.png" width="700"/>
 </p>
 
 **📝 Description:**
@@ -63,10 +63,10 @@ Impact–Effort Matrix helps the team determine the **impact** and **effort** of
 
 | Quadrant | Meaning | Project Example | Action |
 |-----------|----------|------------------|------------|
-| **Must Have (High Impact – Low Effort)** | Những tính năng mang lại giá trị lớn cho người dùng nhưng dễ phát triển. Đây là **ưu tiên cao nhất** cho phiên bản MVP. | Login, Course Schedule Information, Push Notification | ✅ Phát triển ngay trong giai đoạn đầu (MVP). |
-| **Should Have (High Impact – High Effort)** | Tính năng quan trọng, nhưng cần nhiều thời gian hoặc công sức hơn để hoàn thiện. | Personal Calendar, Campus Map Navigation, Course Tasks Management, Class Chatroom | 🔄 Lên kế hoạch cho giai đoạn mở rộng (Beta). |
-| **Could Have (Low Impact – Low Effort)** | Có thể thêm vào để tăng trải nghiệm, nhưng không cần thiết cho MVP. | Shared Course Forum, Course Session Notion | 💭 Cân nhắc thêm sau khi hoàn thiện chức năng chính. |
-| **Delegate (Low Impact – High Effort)** | Tính năng không mang lại giá trị lớn so với công sức bỏ ra. | Notation, Map Path Finding | 🚫 Tạm thời loại bỏ khỏi phạm vi dự án hoặc giao cho giai đoạn R&D. |
+| **Must Have (High Impact – Low Effort)** | Features that provide great value to users but are easy to develop. These are the **highest priority** for an MVP. | Login, Course Schedule Information, Push Notification | ✅ Develop right in the early stage (MVP). |
+| **Should Have (High Impact – High Effort)** | An important feature, but one that takes more time or effort to perfect. | Personal Calendar, Campus Map Navigation, Course Tasks Management, Class Chatroom | 🔄 Planning for the expansion phase (Beta). |
+| **Could Have (Low Impact – Low Effort)** | Can be added for added experience, but not necessary for MVP. | Shared Course Forum, Course Session Notion | 💭 Consider further after completing the main function. |
+| **Delegate (Low Impact – High Effort)** | The feature does not provide much value for the effort. | Notation, Map Path Finding | 🚫 Temporarily remove from project scope or assign to R&D phase. |
 
 > 💡 *Insight:* Categorization helps the team focus development resources on features with **High Impact – Low Effort**, ensuring a quick, efficient MVP launch that is of real value to students.
 
@@ -74,44 +74,44 @@ Impact–Effort Matrix helps the team determine the **impact** and **effort** of
 
 ## 🔄 5. User Flows
 
-**Mô tả cách người dùng tương tác với các tính năng chính trong ứng dụng BkHelper.**  
-Dưới đây là hai luồng người dùng quan trọng nhất trong MVP: *Campus Map* và *Course Schedule*.
+**Describe how users interact with key features in the BkHelper app.**
+Here are the two most important user flows in the MVP: *Campus Map Flow* and *Course Schedule Flow*.
 
 ---
 
 ### 🗺️ 5.1 Campus Map Flow
 
 <p align="center">
-  <img src="https://github.com/ThinhNguyen7204/Share_Images/blob/master/1.%20DACN_Images/Campus%20map%20Flow.drawio.png" alt="Campus Map Flow" width="700"/>
+  <img src="https://github.com/ThinhNguyen7204/Share_Images/blob/master/DACN_Images/Campus%20map%20Flow.drawio.png" alt="Campus Map Flow" width="700"/>
 </p>
 
-**📘 Mô tả:**  
-Luồng này mô tả cách sinh viên sử dụng tính năng **Bản đồ AR trong khuôn viên** để tìm đường đến lớp học.  
-1. Sinh viên mở ứng dụng → chọn **Campus Map**.  
-2. Hệ thống truy cập vị trí hiện tại của người dùng.  
-3. Sinh viên nhập tên tòa nhà hoặc mã lớp.  
-4. Ứng dụng hiển thị **bản đồ 3D/AR** và chỉ dẫn di chuyển.  
-5. Khi đến gần điểm đích, hệ thống gửi thông báo “Bạn đã đến nơi!”.  
+**📘 Description:**  
+This flow describes how a student uses the **Campus AR Map** feature to find their way to class.
+1. The student opens the app → selects **Campus Map**.
+2. The system accesses the user’s current location.
+3. The student enters the building name or class code.
+4. The app displays the **3D/AR map** and directions.
+5. When approaching the destination, the system sends a notification “You have arrived!”.
 
-> 🎯 *Giá trị:* Giúp sinh viên mới nhanh chóng tìm đến phòng học, giảm thời gian tìm kiếm và cải thiện trải nghiệm trong khuôn viên trường.
+> 🎯 *Value:* Help new students quickly find their classrooms, reduce search time and improve the campus experience. Especially the campus at Campus 1 at 268 Ly Thuong Kiet, District 10, Ho Chi Minh City (14.8ha wide)
 
 ---
 
 ### 📅 5.2 Course Schedule Flow
 
 <p align="center">
-  <img src="https://github.com/ThinhNguyen7204/Share_Images/blob/master/1.%20DACN_Images/Course%20Schedule%20Flow.drawio.png" alt="Course Schedule Flow" width="700"/>
+  <img src="https://github.com/ThinhNguyen7204/Share_Images/blob/master/DACN_Images/Course%20Schedule%20Flow.drawio.png" alt="Course Schedule Flow" width="700"/>
 </p>
 
-**📘 Mô tả:**  
-Luồng này thể hiện quá trình sinh viên tương tác với tính năng **Thời khóa biểu thông minh**.  
-1. Người dùng đăng nhập vào ứng dụng.  
-2. Ứng dụng đồng bộ dữ liệu lịch học từ **MyBK / Google Calendar**.  
-3. Lịch học hiển thị dưới dạng **bảng hoặc timeline trực quan**.  
-4. Sinh viên có thể lọc theo ngày, tuần hoặc học phần.  
-5. Khi có thay đổi từ hệ thống (phòng học, giảng viên, thời gian), ứng dụng gửi thông báo đẩy (push notification).  
+**📘 Description:**  
+This flow shows the process of students interacting with the **Personal Timetable** feature.
+1. User logs into the application.
+2. The application synchronizes class schedule data from **MyBK / Google Calendar**.
+3. Class schedule is displayed as a **visual table or timeline**.
+4. Students can filter by day, week or section.
+5. When there is a change from the system (classroom, lecturer, time), the application sends a push notification.
 
-> 🎯 *Giá trị:* Giúp sinh viên theo dõi thời khóa biểu theo thời gian thực, tránh bỏ lỡ buổi học và dễ dàng quản lý lịch cá nhân.
+> 🎯 *Value:* Helps students track their schedules in real time, avoid missing classes, and easily manage their personal schedules.
 
 ---
 
