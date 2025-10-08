@@ -18,7 +18,7 @@ Below are the main content sections of the Wiki.
 | | |
 |--|--|
 | **Project Name** | ***BkHelper*** |
-| **Slogan** | ***BkHelper – Ứng dụng hỗ trợ sinh viên Bách Khoa trong việc quản lý thời khóa biểu, phòng học và thông báo quan trọng theo thời gian thực.*** |
+| **Slogan** | ***BkHelper – The Guardian of Every HCMUTer’s Journey.*** |
 | **Purpose and goals** | ***BkHelper is a smart application designed specifically for students of Ho Chi Minh City University of Technology. The application helps optimize the learning experience and manage academic information in an effective, intuitive and modern way.*** |[text](url)
 ---
 
