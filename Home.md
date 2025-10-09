@@ -27,14 +27,14 @@ Below are the main content sections of the Wiki.
 
 | Ứng dụng | Chức năng chính | Điểm mạnh | Hạn chế / Cơ hội cải thiện |
 |-----------|----------------|------------|-----------------------------|
-| App 1 | ... | ... | ... |
-| App 2 | ... | ... | ... |
-| App 3 | ... | ... | ... |
-| App 4 | ... | ... | ... |
-| App 5 | ... | ... | ... |
+| Moodle | LMS: khóa học, bài tập, quiz, diễn đàn, plugin mở rộng | Mã nguồn mở, nhiều plugin, quản lý học tập mạnh | Cài đặt phức tạp, giao diện chưa thân thiện |
+| BK-StudyHub | Quản lý TKB, dự đoán điểm số, theo dõi tiến độ và review | Dễ dùng, truy cập nhanh, tối ưu cho sinh viên BK | Ít tính năng nâng cao, chưa rõ hỗ trợ kiểm tra & đánh giá |
+| Google Maps | Dẫn đường, tìm địa điểm, bản đồ vệ tinh, thông tin địa điểm | Bản đồ chi tiết, dẫn đường tốt, cập nhật liên tục | Cần mạng, sai lệch ở vùng hẻo lánh, lo ngại quyền riêng tư |
+| Google Calendar | Tạo & chia sẻ sự kiện, nhắc nhở, tích hợp Gmail/Meet | Đồng bộ nhanh, dễ dùng, nhắc nhở hiệu quả | Giao diện ít tùy biến, không quản lý công việc phức tạp |
+| Notion | Ghi chú, database, quản lý dự án, tích hợp đa nội dung | Linh hoạt, kết hợp ghi chú & công việc, dễ chia sẻ | Cần thời gian làm quen, nhắc nhở và lịch còn hạn chế |
 
-> 💬 *Nhận xét:* Từ bảng trên, nhóm xác định được khoảng trống thị trường nằm ở…  
-> (viết ngắn gọn 2–3 câu tóm tắt insight chính).
+
+> 💬 *Nhận xét:* Từ bảng trên, nhóm xác định được khoảng trống thị trường nằm ở ứng dụng học tập đơn giản, nhẹ, dễ truy cập, nhưng vẫn hỗ trợ tài liệu, ôn tập và đánh giá. Các nền tảng lớn như Moodle quá nặng, trong khi StudyHubBKU còn thiếu tính năng nâng cao — đây là cơ hội để phát triển giải pháp học tập tối ưu cho sinh viên.
 
 ---
 
