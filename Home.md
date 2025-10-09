@@ -23,18 +23,17 @@ Below are the main content sections of the Wiki.
 ---
 
 ## 📊 2. Market Research
-**Mục tiêu:** Phân tích các sản phẩm tương tự và xác định cơ hội thị trường cho ứng dụng của nhóm.
+**Objective:** Analyze similar products and identify market opportunities for the team's application.
 
-| Ứng dụng | Chức năng chính | Điểm mạnh | Hạn chế / Cơ hội cải thiện |
+| Application | Main functions | Strengths | Limitations / Opportunities for improvement |
 |-----------|----------------|------------|-----------------------------|
-| Moodle | LMS: khóa học, bài tập, quiz, diễn đàn, plugin mở rộng | Mã nguồn mở, nhiều plugin, quản lý học tập mạnh | Cài đặt phức tạp, giao diện chưa thân thiện |
-| BK-StudyHub | Quản lý TKB, dự đoán điểm số, theo dõi tiến độ và review | Dễ dùng, truy cập nhanh, tối ưu cho sinh viên BK | Ít tính năng nâng cao, chưa rõ hỗ trợ kiểm tra & đánh giá |
-| Google Maps | Dẫn đường, tìm địa điểm, bản đồ vệ tinh, thông tin địa điểm | Bản đồ chi tiết, dẫn đường tốt, cập nhật liên tục | Cần mạng, sai lệch ở vùng hẻo lánh, lo ngại quyền riêng tư |
-| Google Calendar | Tạo & chia sẻ sự kiện, nhắc nhở, tích hợp Gmail/Meet | Đồng bộ nhanh, dễ dùng, nhắc nhở hiệu quả | Giao diện ít tùy biến, không quản lý công việc phức tạp |
-| Notion | Ghi chú, database, quản lý dự án, tích hợp đa nội dung | Linh hoạt, kết hợp ghi chú & công việc, dễ chia sẻ | Cần thời gian làm quen, nhắc nhở và lịch còn hạn chế |
+| Moodle | LMS: courses, exercises, quizzes, forums, plugin extensions | Open source, many plugins, strong learning management | Complex installation, unfriendly interface |
+| BK-StudyHub | Timetable management, score prediction, progress tracking and review | Easy to use, quick access, optimized for BK students | Few advanced features, unclear support for testing & evaluation |
+| Google Maps | Navigation, location search, satellite maps, location information | Detailed maps, good navigation, continuous updates | Network required, errors in remote areas, privacy concerns |
+| Google Calendar | Create & share events, reminders, Gmail/Meet integration | Fast sync, easy to use, effective reminders | Minimally customizable interface, no complex task management |
+| Notion | Notes, database, project management, multi-content integration | Flexible, combines notes & tasks, easy to share | Needs time to get used to, reminders and calendar are limited |
 
-
-> 💬 *Nhận xét:* Từ bảng trên, nhóm xác định được khoảng trống thị trường nằm ở ứng dụng học tập đơn giản, nhẹ, dễ truy cập, nhưng vẫn hỗ trợ tài liệu, ôn tập và đánh giá. Các nền tảng lớn như Moodle quá nặng, trong khi StudyHubBKU còn thiếu tính năng nâng cao — đây là cơ hội để phát triển giải pháp học tập tối ưu cho sinh viên.
+> 💬 *Comments:* From the table above, the team identified a market gap in simple, lightweight, easy-to-access learning applications, but still supports documents, review and assessment. Large platforms like Moodle are too heavy, while StudyHubBKU lacks advanced features — this is an opportunity to develop an optimal learning solution for students.
 
 ---
 
