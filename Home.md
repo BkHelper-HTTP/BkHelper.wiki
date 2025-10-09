@@ -33,7 +33,7 @@ Below are the main content sections of the Wiki.
 | Google Calendar | Create & share events, reminders, Gmail/Meet integration | Fast sync, easy to use, effective reminders | Minimally customizable interface, no complex task management |
 | Notion | Notes, database, project management, multi-content integration | Flexible, combines notes & tasks, easy to share | Needs time to get used to, reminders and calendar are limited |
 
-> 💬 *Comments:* From the table above, the team identified a market gap in simple, lightweight, easy-to-access learning applications, but still supports documents, review and assessment. Large platforms like Moodle are too heavy, while StudyHubBKU lacks advanced features — this is an opportunity to develop an optimal learning solution for students.
+> 💬 *Remarks:* From the table above, the team identified a market gap in simple, lightweight, easy-to-access learning applications, but still supports documents, review and assessment. Large platforms like Moodle are too heavy, while StudyHubBKU lacks advanced features — this is an opportunity to develop an optimal learning solution for students.
 
 ---
 
